@@ -2,12 +2,12 @@
 
 ng-app - określa jaka część drzewa DOM będzie zarządzana przez AngularJS
 
-<html>
-  // niezarządzana przez angulara
-  <div ng-app>
-  //zarządzana przez Angulara
-  </div>
-</html>
+`<html>`
+  `// niezarządzana przez angulara`
+  `<div ng-app>`
+  `//zarządzana przez Angulara`
+  `</div>`
+`</html>`
 
 Przykład 1
 <!DOCTYPE html>
